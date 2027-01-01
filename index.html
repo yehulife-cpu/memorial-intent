@@ -266,6 +266,56 @@ h2{
 .yt:focus-visible{outline:3px solid var(--gold-light);outline-offset:3px}
 .yt .play{font-size:13px}
 
+/* ---------- last checklist ---------- */
+.last-sub{
+  display:inline-block;margin:0 0 18px;padding:5px 14px;
+  border-radius:999px;background:#F6EEDC;border:1px solid #E3D2AB;
+  font-size:15.5px;font-weight:700;line-height:1.55;color:var(--gold-ink);
+}
+.last-warn{
+  margin:0 0 18px;padding:18px 18px 17px;border-radius:16px;
+  background:#FFF9EB;border:1px solid #E0C68A;border-left:5px solid var(--gold);
+  font-size:17.5px;line-height:1.68;font-weight:700;color:#3E2F14;
+}
+.last-warn .warn-label{
+  display:block;margin-bottom:4px;font-size:14.5px;font-weight:800;
+  letter-spacing:.06em;color:var(--gold-ink);
+}
+.last-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.last-item{
+  display:flex;align-items:flex-start;gap:13px;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:19px 18px 18px;box-shadow:var(--shadow);
+  transition:border-color .15s ease,background .15s ease;
+}
+.last-item:has(.last-check:checked){border-color:var(--gold);background:#FFFDF7}
+.last-check{
+  flex:0 0 auto;width:28px;height:28px;margin:3px 0 0;
+  accent-color:var(--purple);cursor:pointer;
+}
+.last-check:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.last-body{min-width:0;flex:1 1 auto}
+.last-label{display:block;cursor:pointer}
+.last-name{
+  display:block;font-size:19.5px;font-weight:800;line-height:1.45;
+  letter-spacing:-.02em;color:var(--purple-deep);
+}
+.last-check:checked ~ .last-body .last-name{color:var(--purple)}
+.last-desc{display:block;margin:6px 0 0;font-size:17px;line-height:1.7;color:var(--ink)}
+.last-link{
+  display:inline-flex;align-items:center;flex-wrap:wrap;gap:2px 6px;min-height:46px;margin-top:10px;padding:8px 14px;
+  border-radius:13px;border:1.5px solid rgba(58,31,93,.32);background:#F7F3FB;
+  font-size:16.5px;font-weight:800;line-height:1.4;color:var(--purple);text-decoration:none;
+}
+.last-link:hover{background:#EEE7F7}
+.last-link:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.last-link .ext{font-size:15px;font-weight:700;color:var(--purple-mid)}
+.last-foot{
+  margin:18px 0 0;padding:14px 16px;border-radius:14px;
+  background:var(--ivory-deep);border:1px solid #E6DDD0;
+  font-size:15.5px;line-height:1.65;color:#554C63;
+}
+
 /* ---------- footer ---------- */
 .footer{
   margin-top:46px;padding:34px 20px 46px;
@@ -435,6 +485,45 @@ h2{
         <a class="yt" href="https://www.youtube.com/@%EC%A0%95%EC%84%A0%EC%9C%A0%EC%98%88%ED%9B%84" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span> 유튜브 채널 · 정선유의 장례 이야기</a>
       </div>
     </div>
+  </section>
+
+  <section class="section last" aria-labelledby="last-title">
+    <p class="kicker" aria-hidden="true">Checklist</p>
+    <h2 id="last-title">함께 챙기면 좋은 마지막 정리</h2>
+    <p class="last-sub">선택 사항 · 공식 기관 별도 등록 안내</p>
+    <p class="last-warn"><span class="warn-label">꼭 확인해 주세요</span>아래 항목을 체크해도 문화원 의향서만으로 법적 효력이 생기지 않습니다. 실제 등록은 반드시 해당 공식 기관에서 별도로 신청하셔야 합니다.</p>
+    <ul class="last-list">
+      <li class="last-item">
+        <input class="last-check" type="checkbox" id="last-check-1">
+        <div class="last-body">
+          <label class="last-label" for="last-check-1">
+            <span class="last-name">사전연명의료의향서</span>
+            <span class="last-desc">지정 등록기관(보건소·병원 등)을 방문해 신분증을 지참하고 작성하셔야 법적 효력이 생깁니다.</span>
+          </label>
+          <a class="last-link" href="https://www.lst.go.kr" target="_blank" rel="noopener noreferrer">공식 안내 보기 <span class="ext">국립연명의료관리기관 ↗</span></a>
+        </div>
+      </li>
+      <li class="last-item">
+        <input class="last-check" type="checkbox" id="last-check-2">
+        <div class="last-body">
+          <label class="last-label" for="last-check-2">
+            <span class="last-name">장기·인체조직 기증 희망 등록</span>
+            <span class="last-desc">국립장기조직혈액관리원(KONOS) 지정 등록기관을 방문하거나 온라인 본인인증으로 등록할 수 있습니다.</span>
+          </label>
+          <a class="last-link" href="https://www.konos.go.kr" target="_blank" rel="noopener noreferrer">공식 안내 보기 <span class="ext">국립장기조직혈액관리원 ↗</span></a>
+        </div>
+      </li>
+      <li class="last-item">
+        <input class="last-check" type="checkbox" id="last-check-3">
+        <div class="last-body">
+          <label class="last-label" for="last-check-3">
+            <span class="last-name">법적 유언장 (재산 상속 등)</span>
+            <span class="last-desc">민법상 자필증서·공정증서 등 정식 법정 요건이 별도로 필요합니다.</span>
+          </label>
+        </div>
+      </li>
+    </ul>
+    <p class="last-foot">체크 표시는 이 화면에서 함께 확인하기 위한 참고용이며, 저장되거나 어디로도 전송되지 않습니다. 공식 기관 등록은 위 안내를 참고해 해당 기관에서 직접 진행해 주세요.</p>
   </section>
 
 </main>
